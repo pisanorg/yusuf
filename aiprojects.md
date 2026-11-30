@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">106 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">107 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
   <li><a href="#delivery-canary">Delivery Canary</a></li>
   <li><a href="#qualified-overtime-checker">Qualified Overtime Checker</a></li>
   <li><a href="#us-duty-price-sheet">US Duty Price Sheet</a></li>
   <li><a href="#donation-receipts">Donation Receipts</a></li>
-  <li><a href="#health-page-tracker-watch">Health Page Tracker Watch</a></li>
 </ul>
 <h4 class="toc-group">Systems &amp; Architecture</h4>
 <ul>
@@ -119,6 +119,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Accessibility</h4>
 <ul>
+  <li><a href="#health-page-tracker-watch">Health Page Tracker Watch</a></li>
   <li><a href="#popup-check">Popup Check</a></li>
   <li><a href="#accessibility-fleet-log">Accessibility Fleet Log</a></li>
   <li><a href="#acr-draft">ACR Draft</a></li>
@@ -187,6 +188,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Heard-As Check](https://heard-as-check.hintwise.org)
+
+A validator such as veraPDF tells you whether a tagged PDF follows the rules of PDF/UA. It does not tell you what a listener hears. An issue on fulgur, a tool that makes tagged PDFs, put it in one line: "veraPDF's PDF/UA-1 check passes all three, but assistive technology reads the text wrong". The faults were right-to-left lines read backwards, a missing language and a repeated heading title. Heard-As Check is for the people who build tools like that (HTML-to-PDF pipelines, Typst and LaTeX tagging, report and invoice generators) and for small PDF-remediation teams. Drop a tagged PDF and it shows, page by page, what a PDF viewer's tagged layer hands to a screen reader, the reading your structure tree intended, where the two differ, and veraPDF's verdict beside them. That is where the faults a validator lets through show up: a figure with no description, a table whose header cells do not fit, Hebrew or Arabic stored in visual order, text read in another order than the tags say. Quirks of the viewer itself are listed apart and not counted against your file. Three recorded examples open without signing in. Signed in, you get 20 checks a day, can save each version of a document and compare any two runs, and can add a step to your GitHub CI that fails the pull request when a file has a new fault. Your PDF is deleted when the check ends.
+
+The honest limitation is that it is a simulation, not a screen reader. The reading comes from one pinned viewer, pdf.js in Chromium, and NVDA, JAWS, VoiceOver and Acrobat each build their own, so they may hear the same file differently. Forms, spoken math and scanned pages are not covered. It is for catching regressions in what your tool makes, next to a validator. Before a release that matters, you still want a real screen reader.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/heard-as-check](https://github.com/pisanuw/claude-built-apps/tree/main/heard-as-check)
+
+(Last update November 2026)
 
 ### [Tagging Doctor](https://tagging-doctor.hintwise.org)
 
