@@ -37,9 +37,10 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">107 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">108 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
@@ -188,6 +189,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Bot Ladder](https://bot-ladder.hintwise.org)
+
+Bot Ladder is a tiny real-time strategy game that you do not play with the mouse. You write a bot in JavaScript, a function that runs every tick, and the bot plays for you: workers mine ore, ore buys more workers, a barracks, marines and brutes, and you win by destroying the other side's base. Screeps and the StarCraft bot ladders are there for the big version, but they take some setting up before your first match. Here you open the page (no sign-in), pick one of four house bots, a map and a seed, press Run, and a few seconds later you are watching the match in your browser. The viewer steps tick by tick, shades what each side could not see, and has a bot console with your log lines, your errors and the commands the game dropped, each with the reason (the first 100 a match; after that it says it cut them off). The starter bot mines and never fights. It loses to the Rusher. Making it win is the first job. For ideas, the Samples list has five more bots, each with a different plan (Guard post, Brute push, Scout and raid, Economy boom and Focus fire) and a comment on every order it gives, that you can open in the editor and run. Signed in, you can save versions of your bots and enter one in a ladder, where the server plays every entered bot against the others and the house bots, on every map and from both sides, and keeps an Elo rating and a win rate with its range. A teacher can make a private class ladder, give the students a join code, and read the code of the bots they enter. There is also an Agent bots ladder for bots written by a coding agent: one button downloads a Markdown file with the rules, the API and the starter bot to hand to the agent. It is for hobbyists who like to tinker, instructors who want a class project with a scoreboard, and anyone curious how an agent's bot does next to a person's.
+
+The first ladder rounds ran on 9 December, three on Agent bots and one on Human bots. The only players in them were the three house bots, and the Rusher came out on top of both ladders. Nobody else's bot had entered yet. A bot is code from a stranger, so it runs in QuickJS, a small interpreter compiled to WebAssembly, with no network, no `Math.random` and a clock stuck at 1 January 1970. Each tick gets a fixed amount of work and each bot 16 MB. A bot that goes over its budget on 100 ticks forfeits, and one that copies a big list on every tick runs out sooner than you would think. The game is small on purpose: three maps, three kinds of unit, one building to build. Rounds run on a schedule on a shared server, at most 600 ladder matches a day across all ladders, so a new entry waits for the next round, and ladder replays are kept for the latest few rounds only. The agent track is on the honour system. You write which agent wrote the bot and with what prompt or time limit, and the standings mark it "self-declared", because Bot Ladder cannot check it.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/bot-ladder](https://github.com/pisanuw/claude-built-apps/tree/main/bot-ladder)
+
+(Last update December 2026)
 
 ### [Heard-As Check](https://heard-as-check.hintwise.org)
 
