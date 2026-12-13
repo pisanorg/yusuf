@@ -37,9 +37,10 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">108 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">109 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
@@ -189,6 +190,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Brick by Constraint](https://brick-by-constraint.hintwise.org)
+
+You can draw almost anything with little cubes in MagicaVoxel. Building it out of real bricks is another matter: you have to choose the bricks, stagger the joints so the wall does not come apart, and find out whether that overhang is held up by anything before you buy the parts. The usual way is to place every brick by hand in a design program. Or build it and watch it fall over. Brick by Constraint does the first pass for you, in the browser. Open a `.vox` file, a picture (white is tall), draw the layers on a grid, or pick one of six samples, and it covers every cell with one of eleven standard bricks from 1x1 to 2x8, one colour to a brick, scanning every other layer from the far corner so the seams stagger the way builders stagger them. Then it checks the model stud by stud. A union-find over the bricks that share a stud gives the pieces, and each brick is grounded, hung (held only by a brick above it), floating, or sitting on a single stud. Floating bricks get a red hatch, and **Add supports** drops a column under each one. **Improve the layout** runs a seeded local search (merge two bricks, split one, retile a small patch) that never makes the verdict worse and goes for fewer bricks and fewer seams stacked over each other; Undo takes it back. You get numbered build steps, twelve bricks at most to a step, a parts list with part numbers that downloads as CSV, and an `.ldr` file for LDraw programs such as LeoCAD and LDView. None of that needs an account. Signed in, you can save models and share a link that shows the check, the 3D view and the steps. It is for people who design their own models, voxel artists who want one on the shelf, and anyone who wants to show students union-find and local search doing a real job.
+
+The honest limitation is that it checks connections, not physics. It knows which bricks sit on which studs. It does not know weight, how hard studs grip, or glue, so a tall model that "holds together" here can still tip over, and a long overhang can still sag. Treat it as a guide. The parts are only the eleven bricks, all one layer high: no plates, tiles or slopes. A model larger than 48 cells on a side, or with more than 8,000 cells, is scaled down to fit. The search also has its own opinions. A brick costs 10 and a stacked seam costs 3, so on a big solid block it will sometimes use more bricks to get rid of seams, and the card tells you it did.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/brick-by-constraint](https://github.com/pisanuw/claude-built-apps/tree/main/brick-by-constraint)
+
+(Last update December 2026)
 
 ### [Bot Ladder](https://bot-ladder.hintwise.org)
 
