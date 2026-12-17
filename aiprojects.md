@@ -37,15 +37,19 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">109 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">110 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
   <li><a href="#delivery-canary">Delivery Canary</a></li>
+</ul>
+<h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
+<ul>
   <li><a href="#qualified-overtime-checker">Qualified Overtime Checker</a></li>
   <li><a href="#us-duty-price-sheet">US Duty Price Sheet</a></li>
   <li><a href="#donation-receipts">Donation Receipts</a></li>
@@ -190,6 +194,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [AI for Professors](https://ai-for-professors.hintwise.org)
+
+Most advice to faculty about AI is either a ban or a list of prompts. Neither helps much with the questions that come up in an actual course: what are students really doing with these tools, will my assignments still measure anything, can a detector tell me who cheated, and what should my syllabus say? AI for Professors is a free course for anyone who teaches at a college or university, and it tries to answer them. There are twenty short modules, about nine hours in all, in five parts: foundations (a short history, how language models work and why they get things wrong, choosing one), working with Claude (setting it up, prompting, privacy and your institution's rules, your own materials), what students are doing (how they use AI, why detectors fail, writing a course policy, teaching students to use it well), designing assignments and assessment (stress-testing your own assignments, redesigning them, exams, playbooks by discipline), and teaching and research with Claude. Every module stands on its own. Each has a short quiz drawn from a larger pool, an "In your course" box for your own notes, and worked examples that were actually run in Claude, transcripts included. Ten small projects, 15 to 25 minutes each, have you build something for your own course, and a gallery lets people share what they made. You do not need to sign in to start. Progress stays in your browser, and if you sign in it follows you to another device.
+
+The honest limitation is that it is a snapshot. The tools change every few months, and the sources behind each module were checked in December 2026. One module (redesigning assignments) and an optional sixth part on building your own small apps are still marked Draft, because not every source behind them has been read yet, and the certificate is only a preview: you cannot claim one yet. The worked examples use Claude because that is what I use. The ideas carry over to other assistants; the steps and screenshots do not. The text is CC BY 4.0, so you can reuse it in your own workshops.
+
+README: [github.com/pisan-labs/ai-for-professors](https://github.com/pisan-labs/ai-for-professors)
+
+(Last update December 2026)
 
 ### [Brick by Constraint](https://brick-by-constraint.hintwise.org)
 
