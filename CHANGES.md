@@ -69,3 +69,5 @@ Format: `YYYY-MM-DD [type] description` (max 200 chars). Types: decision, plan, 
 2026-11-26 [doc] aiprojects: add Tagging Doctor (launched 26 Nov); StepWise moves from Latest to Algorithms & Reasoning (now 11 entries); 106 projects
 
 2026-12-17 [doc] aiprojects: add AI for Professors (launched 17 Dec); Latest back to the 7 newest, with Qualified Overtime Checker, US Duty Price Sheet and Donation Receipts in a new Small Business & Nonprofit Tools group; 110 projects
+
+2026-12-17 [doc] aiprojects: add MyUni (myuni.top, UW course evaluations search) at the top of Latest; Delivery Canary moves to Small Business & Nonprofit Tools; 111 projects

@@ -37,19 +37,20 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">110 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">111 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#myuni">MyUni</a></li>
   <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
-  <li><a href="#delivery-canary">Delivery Canary</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
+  <li><a href="#delivery-canary">Delivery Canary</a></li>
   <li><a href="#qualified-overtime-checker">Qualified Overtime Checker</a></li>
   <li><a href="#us-duty-price-sheet">US Duty Price Sheet</a></li>
   <li><a href="#donation-receipts">Donation Receipts</a></li>
@@ -194,6 +195,14 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [MyUni](https://myuni.top)
+
+Choosing a section at UW usually means asking around, reading RateMyProfessors, or guessing. The university's own course evaluation results would help, but they are not easy to find. MyUni puts them next to the schedule for all three UW campuses, Seattle, Bothell and Tacoma. It covers every course and instructor in the UW time schedules from Autumn 2020 to Spring 2026, about 13,700 courses and 12,600 instructors. The evaluation numbers (IASystem) came from the university through a public records request. One search box on the home page finds any department, course or professor. Each has its own page: a course page quotes the catalog description, lists who has taught it and how each section was rated; a professor page lists what they have taught, with their evaluations; a department page lists, for each quarter, the top-rated instructors, the ones with the lightest workload, and the ones students found most worth the time. The plain-language summaries of the numbers come from fixed rules over the numbers, not from a language model, and the rules for the lists are on the methodology page. RateMyProfessors is linked, never copied. Every page is plain HTML built ahead of time, about 27,000 of them, so search engines can read it, and the app takes over in the browser. It is for students choosing sections, and for anyone curious how a course has been taught over the years.
+
+The honest limitation is that the data stops at Spring 2026 and is rebuilt by hand, so it is not the current quarter. Evaluation numbers come from the students who answered, which for some sections is only a handful, and the pages say when a sample is small. Instructor names come from the time schedule, which sometimes spells the same person two ways or gives only an initial; I merge the obvious cases, and names with only an initial get no summary because they may be several people. MyUni is not affiliated with UW, and it shows ads. Corrections are welcome through the about page.
+
+(Last update December 2026)
 
 ### [AI for Professors](https://ai-for-professors.hintwise.org)
 
