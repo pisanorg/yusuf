@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">77 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">78 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">111 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">112 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
   <li><a href="#myuni">MyUni</a></li>
   <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
-  <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -126,6 +126,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Accessibility</h4>
 <ul>
+  <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
   <li><a href="#health-page-tracker-watch">Health Page Tracker Watch</a></li>
   <li><a href="#popup-check">Popup Check</a></li>
   <li><a href="#accessibility-fleet-log">Accessibility Fleet Log</a></li>
@@ -195,6 +196,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Term Puzzle Season](https://term-puzzle-season.hintwise.org)
+
+Coding puzzles are a good way to get students writing small programs for fun. The big December puzzle event is the one most people know, but it runs on its own calendar, the later puzzles are too hard for most students, everyone gets the same input so answers get passed around, and the leaderboard rewards whoever is awake when a puzzle opens. Term Puzzle Season lets an instructor or a coding-club adviser run a short season of their own, at the group's level and during the group's term. Sign in, make a group, and it comes with a two-week warm-up season and its first puzzle, Lantern Row, already open. The library has six original puzzles, two at each of three levels: Lantern Row and Bakery Queue (loops, parsing, sorting), Seed Trays and Postcard Swaps (grids, flood fill, graphs), and Stepping Stones and Vault Clock (dynamic programming, cycles). Vault Clock's second stage asks for the value after 10^15 steps, so a plain loop would take months. "Try it" shows an example input and its answers before you add a puzzle. You choose daily or weekly, when each puzzle opens and how long it stays open, in the group's time zone, and the season's rule on AI help ("allowed", "allowed if you say so" or "no AI help"), which players see on every puzzle. Players join with a code and a nickname, never their email, and each gets their own input with one checked answer, so answers cannot simply be passed around. The board counts the days (or weeks) each player solved and their streaks, never speed. You can share a read-only link to it and download it as CSV. You can also add a puzzle of your own: a statement and a spreadsheet of inputs and answers saved as CSV. The answers are turned into salted hashes in your browser before anything is sent, so the app never stores them. It is free, opt-in and ungraded, and players must be 13 or older. It is for CS instructors, coding-club advisers, and anyone who wants their group writing a little code every day.
+
+The honest limitation is that it cannot stop a player from asking an AI, and it does not try. The library's solvers are published with the app's source too, so a player who runs one on their own input gets their answer. Per-player inputs stop answers going around the group. They do not stop that. That is why the board counts showing up instead of speed, why every puzzle shows the season's rule on AI help, and why seasons are ungraded. The library is small, six puzzles, and the app sends no email, so nobody gets a reminder when a puzzle opens. Players have to come back on their own. That is sort of the point. Player data is deleted after the season, 30 days after the last puzzle closes unless the organiser picks another number (7 to 365), so download the board first.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/term-puzzle-season](https://github.com/pisanuw/claude-built-apps/tree/main/term-puzzle-season)
+
+(Last update December 2026)
 
 ### [MyUni](https://myuni.top)
 
