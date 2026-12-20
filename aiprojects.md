@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">78 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">79 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">112 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">113 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
   <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
   <li><a href="#myuni">MyUni</a></li>
   <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#heard-as-check">Heard-As Check</a></li>
-  <li><a href="#tagging-doctor">Tagging Doctor</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -126,6 +126,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Accessibility</h4>
 <ul>
+  <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
   <li><a href="#health-page-tracker-watch">Health Page Tracker Watch</a></li>
   <li><a href="#popup-check">Popup Check</a></li>
@@ -196,6 +197,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Let Me Claude That](https://letmeclaudethat.hintwise.org)
+
+Someone asks you a question Claude could have answered. You can answer it yourself, or you can send them a link. Let Me Claude That is in the spirit of Let Me Google That For You, with one difference: the link shows the real answer. Type the question (up to 500 characters) and pick a tone: Snarky, Kind, or Teach, which adds up to three tips on asking a better question. The tone changes the captions, never the answer. The answer is made once, when you make the link, by Claude Haiku through HintWise (a limited number of free answers each day), or with your own Anthropic key, which goes from your browser straight to Anthropic and never to HintWise. The person you send it to sees a replay on a mock chat page: `claude.ai` typed into an address bar, their question typed in, and the AI-made answer streaming in, with a line saying where it came from. Opening the link never asks Claude again. At the end, "Continue in Claude" opens the real claude.ai with the question filled in. There is no sign-up. Anyone with the link can read it, and the browser that made it can delete it. It is for anyone who answers the same questions over and over. Nothing fancy.
+
+The honest limitation is the hand-off. "Continue in Claude" fills in the question through an address claude.ai accepts today. If claude.ai stops accepting it, the button opens an empty chat and you paste the question yourself. Not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic, PBC.
+
+README: [github.com/pisan-labs/let-me-claude-that-for-you](https://github.com/pisan-labs/let-me-claude-that-for-you)
+
+(Last update December 2026)
 
 ### [Term Puzzle Season](https://term-puzzle-season.hintwise.org)
 
