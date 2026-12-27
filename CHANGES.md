@@ -71,3 +71,5 @@ Format: `YYYY-MM-DD [type] description` (max 200 chars). Types: decision, plan, 
 2026-12-17 [doc] aiprojects: add AI for Professors (launched 17 Dec); Latest back to the 7 newest, with Qualified Overtime Checker, US Duty Price Sheet and Donation Receipts in a new Small Business & Nonprofit Tools group; 110 projects
 
 2026-12-17 [doc] aiprojects: add MyUni (myuni.top, UW course evaluations search) at the top of Latest; Delivery Canary moves to Small Business & Nonprofit Tools; 111 projects
+
+2026-12-27 [doc] aiprojects: add Frank Verdict (launched 27 Dec) at the top of Latest; Heard-As Check moves to Accessibility; 80 apps, 114 projects

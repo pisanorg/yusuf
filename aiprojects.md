@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">79 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">80 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">113 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">114 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#frank-verdict">Frank Verdict</a></li>
   <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
   <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
   <li><a href="#myuni">MyUni</a></li>
   <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
-  <li><a href="#heard-as-check">Heard-As Check</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -126,6 +126,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Accessibility</h4>
 <ul>
+  <li><a href="#heard-as-check">Heard-As Check</a></li>
   <li><a href="#tagging-doctor">Tagging Doctor</a></li>
   <li><a href="#screen-reader-journeys">Screen Reader Journeys</a></li>
   <li><a href="#health-page-tracker-watch">Health Page Tracker Watch</a></li>
@@ -197,6 +198,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Frank Verdict](https://frank-verdict.hintwise.org)
+
+Is it a hot dog? Frank Verdict answers that question and no other. The idea comes from a joke in the TV series *Silicon Valley* (the app has no connection with the show or its makers). Point your phone's camera at your lunch, or choose a photo, and it says "Hot dog.", "Not a hot dog." or "Hard to say.", with a score out of 100. The bet was to do it without a server. The image network is small enough (3.5 MB) to send to your browser and run there, so your photo is never uploaded or saved, and a check costs nothing to run. The network is EfficientNet-Lite0, which already knows a thousand kinds of things, hot dogs included. It does not know french fries, and often called them a hot dog. So I had its last layer replaced with one trained on this single question. On the test photos, the original found about 76% of the hot dogs and the new layer 91%, with no more false alarms. "Hard to say" is there on purpose: when the score lands in the middle, it tells you to move closer and try again instead of guessing. It is free and there is no sign-in. It is for anyone with a phone and a doubtful sandwich, and it makes a small example of transfer learning if you teach that.
+
+The honest limitation is that it gets some wrong. Of 280 photos of hot dogs it found 256, was unsure about 9 and said no to 15. It misses hot dogs that are small in the photo or hidden under fries, cheese or lettuce. Of 1,032 photos of other things it called 5 a hot dog, including a pizza, tacos in a box and a lobster tail with carrots. Toys, drawings and an empty bun fool it too. Take the numbers with some salt: the network may have seen some of those photos when it was first trained, and the cut-offs between the three answers were picked while looking at the same results. The new layer was trained on public photo collections that do not say what licence their photos are under. None of the photos are in the app or its repository.
+
+README: [github.com/pisan-labs/frank-verdict](https://github.com/pisan-labs/frank-verdict)
+
+(Last update December 2026)
 
 ### [Let Me Claude That](https://letmeclaudethat.hintwise.org)
 
