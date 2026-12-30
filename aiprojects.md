@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">80 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">87 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">114 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">121 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
-  <li><a href="#frank-verdict">Frank Verdict</a></li>
-  <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
-  <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
-  <li><a href="#myuni">MyUni</a></li>
-  <li><a href="#ai-for-professors">AI for Professors</a></li>
-  <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
-  <li><a href="#bot-ladder">Bot Ladder</a></li>
+  <li><a href="#nobody-said-that">Nobody Said That</a></li>
+  <li><a href="#will-it-stop">Will It Stop?</a></li>
+  <li><a href="#two-losing-games">Two Losing Games</a></li>
+  <li><a href="#tangle-to-untie">Tangle to Untie</a></li>
+  <li><a href="#share-a-deck">Share-a-Deck</a></li>
+  <li><a href="#worst-case-workshop">Worst Case Workshop</a></li>
+  <li><a href="#sorting-network-golf">Sorting Network Golf</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -83,6 +83,8 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Games &amp; Puzzles</h4>
 <ul>
+  <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
+  <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#tetromino-arcade">Tetromino Arcade</a></li>
   <li><a href="#outguess-me">Outguess Me</a></li>
   <li><a href="#reverse-minesweeper-studio">Reverse Minesweeper Studio</a></li>
@@ -103,6 +105,8 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Playful Experiments</h4>
 <ul>
+  <li><a href="#frank-verdict">Frank Verdict</a></li>
+  <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#poincar-paint">Poincaré Paint</a></li>
   <li><a href="#pluck-lab">Pluck Lab</a></li>
   <li><a href="#brocot-gear-finder">Brocot Gear Finder</a></li>
@@ -140,6 +144,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Working with LLMs &amp; Agents</h4>
 <ul>
+  <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
   <li><a href="#agent-blast-radius">Agent Blast Radius</a></li>
   <li><a href="#prompt-shrink-ray">Prompt Shrink Ray</a></li>
   <li><a href="#prompt-genome">Prompt Genome</a></li>
@@ -152,6 +157,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Teaching with AI: Tutors, Papers &amp; Talks</h4>
 <ul>
+  <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#assignment-stress-test">Assignment Stress Test</a></li>
   <li><a href="#code-viva">Code Viva</a></li>
   <li><a href="#where-does-it-say">Where Does It Say</a></li>
@@ -171,6 +177,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Course &amp; Department Tools</h4>
 <ul>
+  <li><a href="#myuni">MyUni</a></li>
   <li><a href="#dossier-comment-reflector">Dossier Comment Reflector</a></li>
   <li><a href="#student-journey-check">Student Journey Check</a></li>
   <li><a href="#net-units">Net Units</a></li>

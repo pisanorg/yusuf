@@ -73,3 +73,5 @@ Format: `YYYY-MM-DD [type] description` (max 200 chars). Types: decision, plan, 
 2026-12-17 [doc] aiprojects: add MyUni (myuni.top, UW course evaluations search) at the top of Latest; Delivery Canary moves to Small Business & Nonprofit Tools; 111 projects
 
 2026-12-27 [doc] aiprojects: add Frank Verdict (launched 27 Dec) at the top of Latest; Heard-As Check moves to Accessibility; 80 apps, 114 projects
+
+2026-12-30 [doc] aiprojects: add Nobody Said That, Will It Stop?, Two Losing Games, Tangle to Untie, Share-a-Deck, Worst Case Workshop, Sorting Network Golf (launched 30 Dec) at the top of Latest; Frank Verdict moves to Playful Experiments; Let Me Claude That moves to Working with LLMs & Agents; Term Puzzle Season moves to Games & Puzzles; MyUni moves to Course & Department Tools; AI for Professors moves to Teaching with AI: Tutors, Papers & Talks; Brick by Constraint moves to Playful Experiments; Bot Ladder moves to Games & Puzzles; 87 apps, 121 projects
