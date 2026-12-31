@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">82 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">87 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">116 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">121 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#nobody-said-that">Nobody Said That</a></li>
+  <li><a href="#will-it-stop">Will It Stop?</a></li>
+  <li><a href="#two-losing-games">Two Losing Games</a></li>
+  <li><a href="#share-a-deck">Share-a-Deck</a></li>
+  <li><a href="#worst-case-workshop">Worst Case Workshop</a></li>
   <li><a href="#tangle-to-untie">Tangle to Untie</a></li>
   <li><a href="#sorting-network-golf">Sorting Network Golf</a></li>
-  <li><a href="#frank-verdict">Frank Verdict</a></li>
-  <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
-  <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
-  <li><a href="#myuni">MyUni</a></li>
-  <li><a href="#ai-for-professors">AI for Professors</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -83,6 +83,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Games &amp; Puzzles</h4>
 <ul>
+  <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
   <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#tetromino-arcade">Tetromino Arcade</a></li>
   <li><a href="#outguess-me">Outguess Me</a></li>
@@ -104,6 +105,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Playful Experiments</h4>
 <ul>
+  <li><a href="#frank-verdict">Frank Verdict</a></li>
   <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#poincar-paint">Poincaré Paint</a></li>
   <li><a href="#pluck-lab">Pluck Lab</a></li>
@@ -142,6 +144,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Working with LLMs &amp; Agents</h4>
 <ul>
+  <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
   <li><a href="#agent-blast-radius">Agent Blast Radius</a></li>
   <li><a href="#prompt-shrink-ray">Prompt Shrink Ray</a></li>
   <li><a href="#prompt-genome">Prompt Genome</a></li>
@@ -154,6 +157,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Teaching with AI: Tutors, Papers &amp; Talks</h4>
 <ul>
+  <li><a href="#ai-for-professors">AI for Professors</a></li>
   <li><a href="#assignment-stress-test">Assignment Stress Test</a></li>
   <li><a href="#code-viva">Code Viva</a></li>
   <li><a href="#where-does-it-say">Where Does It Say</a></li>
@@ -173,6 +177,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Course &amp; Department Tools</h4>
 <ul>
+  <li><a href="#myuni">MyUni</a></li>
   <li><a href="#dossier-comment-reflector">Dossier Comment Reflector</a></li>
   <li><a href="#student-journey-check">Student Journey Check</a></li>
   <li><a href="#net-units">Net Units</a></li>
@@ -200,6 +205,56 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Nobody Said That](https://nobody-said-that.hintwise.org)
+
+"AI makes things up" is easy to say and hard to show. Nobody Said That shows it with an AI small enough to take apart. The AI has read a short notebook, and every line in it is true: penguins are birds that swim, owls are birds that fly at night, swifts are birds that fly for months, penguins lay eggs. Asked to finish "Penguins are", it says "Penguins are birds that fly at night." No line says that. Your job is to find the lines that made it say it. Cross some out and press Retrain, and the AI reads only what is left and answers again. The case is solved when its sentence is, word for word, one of the lines still in the notebook, and the fewer lines you cross out the better. Stuck? Press any word of the false sentence to see what the AI counted before it chose that word. Once a case is solved, the page shows which true lines each piece of the false sentence came from, and what the AI would have said had it remembered more words. There are 24 cases in four chapters, from one bad line to notebooks of fourteen. "Make your own" lets you write a notebook of 3 to 16 true sentences, pick one of the things the AI says that none of your lines say, and send it to a friend as a link. The lines travel in the link itself, and HintWise's server never receives them. You do not need an account to play; signing in only keeps your progress across devices. It is for anyone who likes a short puzzle, and for anyone teaching an AI course who wants to show a class, on a projector, where a false sentence comes from.
+
+The honest limitation is that the AI is a word counter, not a chatbot. It looks at its last two words and picks the word that came after them most often in its notebook. Large chatbots are far bigger and built differently, so the game shows one way a likely sentence can still be false, and says nothing about how any particular product works. They too are built to produce likely words, though, and likely is not the same as checked. The counting runs in your browser and no model is called, which also means the answers are in the page's code, so there is no leaderboard: it could not be honest. A notebook of your own works only in a language that puts spaces between words.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/nobody-said-that](https://github.com/pisanuw/claude-built-apps/tree/main/nobody-said-that)
+
+(Last update December 2026)
+
+### [Will It Stop?](https://will-it-stop.hintwise.org)
+
+Start with 27 in the red jar. If red is even, halve it; otherwise triple it and add 1. Stop when red is 1. Does it ever stop? It does, after 111 turns, on the way climbing as high as 9,232. Will It Stop? is a daily puzzle built on that question. Every program is a few plain sentences about jars of counters ("Start: red 13. Stop when red is even. Otherwise: take 4 from red."), so no programming background is needed. You read it, stake 10, 25 or 50 play chips on "It stops" or "It never stops", and watch it run. The referee is plain code that runs in your browser, not a language model, and every verdict comes with a reason you can check: it stopped after so many turns; the jars came back to exactly where they were at an earlier turn, so it goes round for ever; or something stays true every turn ("red is always odd") that rules out the stop. "Check it yourself" steps through the run turn by turn. Everyone gets the same five programs each day, from gentle to tricky, a three-line score to share, and, under each result, how everyone else called it once ten bets are in. When five are not enough there is "More programs"; "Make your own", which builds a program from the same words, asks the referee to prove it, and copies a challenge link for a friend; and "Why?", which walks through Contrary, the program that does the opposite of whatever you predict, to show why no program can judge every program (Turing, 1936). "The one nobody knows" is the 27 program again, the Collatz problem: try any start up to a million. Computers have checked every start below 2^71 and all of them stop. Nobody has proved it. Everything plays without signing in; signing in only keeps your record across devices. It is for anyone who likes a daily puzzle, and for a CS teacher who wants a class to feel the halting problem before seeing the proof.
+
+The honest limitation is that the referee proves only what it can say in one of its few sentences. For some programs it cannot prove either answer. Those never appear in the daily set, and in "Make your own" it says so and the program cannot be a challenge. That is the halting problem showing up in a game about the halting problem. The little language is small on purpose, too: one to three jars, at most three "if" lines, six actions, so the programs stay short enough to read.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/will-it-stop](https://github.com/pisanuw/claude-built-apps/tree/main/will-it-stop)
+
+(Last update December 2026)
+
+### [Two Losing Games](https://two-losing-games.hintwise.org)
+
+Game A is a coin that wins 49.5% of the time, so it slowly loses chips. Game B loses chips too. Mix them the right way and your chips climb. That is Parrondo's paradox, and reading about it is much less convincing than watching it happen. Two Losing Games lets you watch, and then hunt for better mixes. Press **Play game A**, then **Play game B**: 1,000 players each play 1,000 turns from 100 chips, the chart draws their average, and both sink (-10.0 and -8.7 chips per 1,000 turns). Then type a pattern of A and B, up to 20 letters, which repeats for the whole run. The page suggests ABB. It climbs, +57.4. Every run gets a verdict (Climbs, Sinks or Barely moves) and an exact drift, worked out from a Markov chain on the chips mod 3 and the place in the pattern, never estimated from the simulation. So the drift is the same every time, and only the simulated average changes with the luck of the run. **New luck** runs it again with another seed, and **Show 5 single players** draws five of the players, to show how much wider one player's luck is than the effect. Until a pattern climbs, game B is described only as "has a secret". Then **Why does that work?** opens. B has a bad coin that it uses when your chips are a multiple of 3. You can toss turn by turn, watch a dial, and see that mixing in A makes B land on its bad coin less often (30.7% of its turns with ABB, against 38.4% alone). It ends with a player who can see the dial and chooses each turn, +314.5, next to a fixed pattern, which is a plan made in advance that never looks at your chips. There are six goals. The first is just to climb, and the rest go from "Use more A than B, and still climb" to "Beat ABB" and "The best there is: +65.2", each with a hint. Every pattern you run goes into a list, best first, and a rotation or a repeat counts as the same strategy. Each run has its own address, so a teacher can open one on the projector, and **Challenge a friend** copies your best drift without the pattern, so your friend still has to find it. No account needed. Signing in (Google or a code sent to your email) keeps your list on every device. It is for anyone who likes a puzzle and understands a coin toss, and for teachers of probability who want a two-minute demonstration with numbers that hold up.
+
+The honest limitation is that the trick only works because game B's odds depend on your chips. It is a lesson in probability, not a way to beat a casino, and the chips are play chips only. The effect is also small. One player's 1,000 turns wander by about 32 chips, more than most patterns gain, which is why the page shows the average of 1,000 players and the exact drift instead of a single game. The two games are fixed: you cannot change the odds or try other versions of the paradox. And the answers to the goals can be read in the source on GitHub. There is no leaderboard, so that is fine.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/two-losing-games](https://github.com/pisanuw/claude-built-apps/tree/main/two-losing-games)
+
+(Last update December 2026)
+
+### [Share-a-Deck](https://share-a-deck.hintwise.org)
+
+The forehead-guessing game is simple. One person holds up a word, the others give clues, and you guess it before the time runs out. Teachers use it for vocabulary review and families play it at game night. The decks are the problem. The phone apps keep most of theirs behind a purchase or a weekly charge, a topic deck on a teacher marketplace costs a few dollars, and the deck you actually want (this week's spelling words, the animals from Friday's field trip) is not for sale anywhere. So somebody writes cards on paper. Share-a-Deck lets an adult make the deck instead. Type a topic and the deck maker writes the cards (with your own Anthropic key, or signed in on HintWise's, which has a daily limit), or paste a list you already have: one word a line, words separated by commas, or two columns copied from a spreadsheet, where the second column becomes the clue. Change, add or remove cards before you play; a card that does not pass the kid-safe check is marked and left out. There are also ten starter decks, from animals and food to space and actions to act out. Every deck plays four ways. On one phone: a 3-2-1 countdown, a timer and big Correct and Pass buttons, or tilt the phone down for Correct and up for Pass, with 1 to 6 teams taking turns and keeping score. On the classroom projector: one big word, a timer bar and the teams' scores, with keys a presentation clicker can press. As the imposter word game: everyone but the imposters gets the same secret word, the phone goes round, you talk, vote and reveal. And on paper: twelve cards to a page on Letter or A4, with dotted cut lines. Sign in to save a deck (accounts are for adults), press Share, and anyone who opens the link plays it without signing in. Another adult can sign in and make their own copy to change. Players are never asked to sign in, and the words, scores and names stay on their device. It is for K-12 and language teachers, parents, and anyone running a game night with kids in the room.
+
+The honest limitation is the "kid-safe" part. The check on shared decks is a word list (English and the most common Spanish and French terms) plus the care of the model that writes the cards. That is not a promise that every deck is perfect, and text in other scripts is not checked by the list at all. So every shared deck has a **Report this deck** button, and after reports from three different browsers the deck is hidden until an admin has a look. A private window counts as another browser, so one determined person can hide a perfectly good deck until then. Have a look over the cards before you share. Tilt has not yet been checked on a real phone, so if it misfires on yours, keep to the buttons.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/share-a-deck](https://github.com/pisanuw/claude-built-apps/tree/main/share-a-deck)
+
+(Last update December 2026)
+
+### [Worst Case Workshop](https://worst-case-workshop.hintwise.org)
+
+Ask what makes quicksort slow and the textbook answer is sorted input. That depends on the pivot. Worst Case Workshop uses the median of the first, middle and last card, and with that pivot sorted cards cost less than an average shuffle. So what does make it slow? The page gives you twenty cards numbered 1 to 20 and lets you find out. Swap two cards (drag one onto the other, press one and then the other, or use the keyboard) and it sorts them again and shows how many comparisons it took, with "Up", "Down" or "No change" beside the count. Sorted cards cost 68, an average shuffle about 80. Par is 118, the count reached by McIlroy's adversary (M. Douglas McIlroy, "A Killer Adversary for Quicksort", 1999), a program that makes up its input while the sort runs. "Where the comparisons go" lists every call of the sort, indented by depth, with what each cost, so you can see which splits to make more lopsided. "Watch the adversary" plays McIlroy's trick one comparison at a time: the cards start blank, and a card gets a number only when the sort compares two blank ones. At the end it is one ordinary arrangement, and "Use these cards" brings it back to the workshop, where one swap beats it. A size slider shows why any of this matters: at 20 cards the adversary costs 1.7 times as much as sorted order, at 1,000 cards it is 250,998 comparisons against 8,963, 28 times as much. "Copy link" puts an arrangement in a link, for a friend or for a student to hand in, and anyone who opens it can check the count. No account needed. Signed in, your saved arrangements follow you to another device. It is for anyone who likes an optimisation puzzle, and for CS students and teachers who want to watch an adversary argument run instead of reading one.
+
+The honest limitation is that the numbers belong to this one quicksort: median of three for the pivot, and a partition that keeps each side in its original order. Many textbooks print a version that rearranges the cards in place, and with that version the same cards give other counts, so the 118 and the 127 here are not every quicksort's. The puzzle uses this version because with the in-place one two swaps from sorted order already reach the maximum, which is not much of a puzzle. The other limit is that the puzzle has a ceiling. 127 is the most any arrangement of 20 cards can cost, "How it works" explains why behind a spoiler, and the page says so when you get there. After that there is nothing left to beat.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/worst-case-workshop](https://github.com/pisanuw/claude-built-apps/tree/main/worst-case-workshop)
+
+(Last update December 2026)
 
 ### [Tangle to Untie](https://tangle-to-untie.hintwise.org)
 

@@ -75,3 +75,5 @@ Format: `YYYY-MM-DD [type] description` (max 200 chars). Types: decision, plan, 
 2026-12-27 [doc] aiprojects: add Frank Verdict (launched 27 Dec) at the top of Latest; Heard-As Check moves to Accessibility; 80 apps, 114 projects
 
 2026-12-31 [doc] aiprojects: add Tangle to Untie, Sorting Network Golf (launched 31 Dec) at the top of Latest; Brick by Constraint moves to Playful Experiments; Bot Ladder moves to Games & Puzzles; 82 apps, 116 projects
+
+2026-12-31 [doc] aiprojects: add Nobody Said That, Will It Stop?, Two Losing Games, Share-a-Deck, Worst Case Workshop (launched 31 Dec) at the top of Latest; Frank Verdict moves to Playful Experiments; Let Me Claude That moves to Working with LLMs & Agents; Term Puzzle Season moves to Games & Puzzles; MyUni moves to Course & Department Tools; AI for Professors moves to Teaching with AI: Tutors, Papers & Talks; 87 apps, 121 projects
