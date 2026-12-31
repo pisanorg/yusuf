@@ -73,3 +73,5 @@ Format: `YYYY-MM-DD [type] description` (max 200 chars). Types: decision, plan, 
 2026-12-17 [doc] aiprojects: add MyUni (myuni.top, UW course evaluations search) at the top of Latest; Delivery Canary moves to Small Business & Nonprofit Tools; 111 projects
 
 2026-12-27 [doc] aiprojects: add Frank Verdict (launched 27 Dec) at the top of Latest; Heard-As Check moves to Accessibility; 80 apps, 114 projects
+
+2026-12-31 [doc] aiprojects: add Tangle to Untie, Sorting Network Golf (launched 31 Dec) at the top of Latest; Brick by Constraint moves to Playful Experiments; Bot Ladder moves to Games & Puzzles; 82 apps, 116 projects

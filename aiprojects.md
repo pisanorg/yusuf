@@ -7,7 +7,7 @@ page_class: page-aiprojects
 <div class="summary-block hire-box" markdown="0">
 <p><strong>Want one built?</strong> I build tools like these with Claude, for small businesses, startups and educators. Email <a href="mailto:builder@hintwise.org?subject=Project%20idea%20(via%20aiprojects)">builder@hintwise.org</a> with a paragraph about the problem. Paid projects welcome, interesting ones may be done for free :-)</p>
 <p><strong>My biggest project:</strong> <a href="#digital-student-assistant">Digital Student Assistant</a>, the AI teaching assistant my data structures students are using now. It asks before it tells and will not hand over homework solutions. Look around with the demo account <code>demo@hintwise.org</code> (no code needed).</p>
-<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">80 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
+<p class="summary-links"><a href="https://github.com/pisanuw/claude-built-apps">82 apps and their code</a> <a href="https://studio.hintwise.org/">600+ ideas I could build for you</a></p>
 </div>
 
 <div class="intro-text">
@@ -37,16 +37,16 @@ Today's AI is a different beast: statistical models, billions of parameters, and
      "#meetme--joint-meeting-finder", two hyphens.
      ============================================================= -->
 <nav class="project-toc" aria-label="Project index">
-<p class="toc-count">114 projects, grouped by topic, newest first within each group</p>
+<p class="toc-count">116 projects, grouped by topic, newest first within each group</p>
 <h4 class="toc-group">Latest</h4>
 <ul>
+  <li><a href="#tangle-to-untie">Tangle to Untie</a></li>
+  <li><a href="#sorting-network-golf">Sorting Network Golf</a></li>
   <li><a href="#frank-verdict">Frank Verdict</a></li>
   <li><a href="#let-me-claude-that">Let Me Claude That</a></li>
   <li><a href="#term-puzzle-season">Term Puzzle Season</a></li>
   <li><a href="#myuni">MyUni</a></li>
   <li><a href="#ai-for-professors">AI for Professors</a></li>
-  <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
-  <li><a href="#bot-ladder">Bot Ladder</a></li>
 </ul>
 <h4 class="toc-group">Small Business &amp; Nonprofit Tools</h4>
 <ul>
@@ -83,6 +83,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Games &amp; Puzzles</h4>
 <ul>
+  <li><a href="#bot-ladder">Bot Ladder</a></li>
   <li><a href="#tetromino-arcade">Tetromino Arcade</a></li>
   <li><a href="#outguess-me">Outguess Me</a></li>
   <li><a href="#reverse-minesweeper-studio">Reverse Minesweeper Studio</a></li>
@@ -103,6 +104,7 @@ Today's AI is a different beast: statistical models, billions of parameters, and
 </ul>
 <h4 class="toc-group">Playful Experiments</h4>
 <ul>
+  <li><a href="#brick-by-constraint">Brick by Constraint</a></li>
   <li><a href="#poincar-paint">Poincaré Paint</a></li>
   <li><a href="#pluck-lab">Pluck Lab</a></li>
   <li><a href="#brocot-gear-finder">Brocot Gear Finder</a></li>
@@ -198,6 +200,26 @@ Today's AI is a different beast: statistical models, billions of parameters, and
   <li><a href="#meetme--joint-meeting-finder">MeetMe</a></li>
 </ul>
 </nav>
+
+### [Tangle to Untie](https://tangle-to-untie.hintwise.org)
+
+Most puzzles reward making things a little simpler with every move. This one does not. Tangle to Untie gives you a loop with 11 crossings that looks knotted and is not. It is Goeritz's unknot from 1934, redrawn on a grid, taken from Kauffman and Lambropoulou's paper on hard unknots and checked with the topology program Regina. You untie it with the three Reidemeister moves, the true moves of knot theory: twist or untwist a loop, push one strand over another or pull two apart, and slide a strand across a crossing. At the start, not one move makes the loop smaller, or even keeps it the same size. All you can do is add crossings. Of the 88 possible first twists, only 14 open up a slide. Tap a strand to twist it, tap a lit region to untwist, pull apart or slide, and a small chart shows your crossing count after every move. On the quickest way it goes up to 12, stays flat for two slides and drops to 10. Then the lit moves get it down to 9 and stop, and you have to go up again. Without going above 12, the shortest way to a plain circle is 18 moves. There is Undo, a Hint that shows the next move (the winning panel counts how many you took), a one-minute warm-up on a smaller loop, a "Watch a solution" button that asks first, since it gives the puzzle away, and a How it works page that shows the moves and where the loop comes from. Copy link shares your line of moves, and whoever opens it can replay it step by step or play on from any step. It works on a phone or a computer, and with a keyboard alone, and never asks you to sign in to play. Signing in only keeps your solves. It is for anyone with a few minutes and a liking for puzzles, and for teachers of algorithms, AI or discrete maths who want a hands-on case where every obvious step is blocked and the way down starts by going up.
+
+The honest limitation is the drawing. The loop is drawn on a grid, so it looks more like a circuit diagram than a piece of rope, and the drawing can turn and shift between moves. It also plays in the plane: every move happens inside one region of the drawing, and nothing goes round the back of the page. And the 18 is the fewest moves for a way that never goes above 12 crossings. Whether a way that climbs higher is shorter was not checked.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/tangle-to-untie](https://github.com/pisanuw/claude-built-apps/tree/main/tangle-to-untie)
+
+(Last update December 2026)
+
+### [Sorting Network Golf](https://sorting-network-golf.hintwise.org)
+
+A sorting network is a sort with no loops and no ifs. Values travel along wires, and a comparator joining two wires puts the smaller value on the upper one. The same comparators run in the same order whatever the input, so the whole question is which ones to add, and how few you can get away with. Sorting Network Golf turns that into a course of seven holes, from 2 wires to 8. Click one wire, then another, to add a comparator (dragging, tapping two wires on a phone, or typing two wire numbers works too). The line above the board counts how many inputs of 0s and 1s still come out wrong, and the board follows one of them through your network: a 1 is drawn thicker than a 0, a comparator that swapped is outlined, and each output in the wrong place is circled, so you can see where it still goes wrong. A comparator that never swaps anything is drawn dashed, with "Does nothing: remove it". Each hole has a par, the proven fewest comparators for that many wires (1, 3, 5, 9, 12, 16 and 19), and you are scored like golf: Par, Bogey, Double bogey. Par cannot be beaten, only matched. When a hole sorts, a list of real numbers runs through your network and comes out in order, and "How it works" explains why checking the 16 inputs of 0s and 1s on 4 wires proves the network sorts every list of 4 numbers. Your best scores stay in your browser. "Copy link" sends a friend your card. The page checks every network in the link again, so a card cannot claim more than its networks earn, and each of your networks stays hidden until the friend chooses to spoil that hole. No account, nothing to sign up for. It is for anyone who likes a puzzle, no coding or maths needed, and for teachers who want students to see why 0s and 1s are enough.
+
+The honest limitation is that two of the pars are borrowed. The game's own tests search every network for 2 to 6 wires and confirm those pars, but the pars for 7 and 8 wires (16 and 19) come from published proofs and are not proved again here. The best networks for every hole are published too, so a card proves your networks sort, not that you found them yourself. Golf works on the honour system too. Progress is kept in one browser on one device, so a new laptop starts from nothing.
+
+README: [github.com/pisanuw/claude-built-apps/tree/main/sorting-network-golf](https://github.com/pisanuw/claude-built-apps/tree/main/sorting-network-golf)
+
+(Last update December 2026)
 
 ### [Frank Verdict](https://frank-verdict.hintwise.org)
 
